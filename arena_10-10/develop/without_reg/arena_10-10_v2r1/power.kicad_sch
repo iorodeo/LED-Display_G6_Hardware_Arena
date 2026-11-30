@@ -7909,7 +7909,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23162"
+		(property "LCSC Part #" "C400631"
 			(at 80.01 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -8045,7 +8045,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1812_4532Metric"
+		(property "Footprint" "Inductor_SMD_4.5x4mm:Inductor_SMD_4.5x4mm"
 			(at 91.44 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -12180,7 +12180,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23162"
+		(property "LCSC Part #" "C400631"
 			(at 80.01 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -14950,7 +14950,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)

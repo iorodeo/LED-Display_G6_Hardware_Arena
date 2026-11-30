@@ -12,4 +12,5 @@
 	(lib (name "USB_C_Receptacle_MC-107DMS") (type "KiCad") (uri "${KIPRJMOD}/USB_C_Receptacle_MC-107DMS.pretty") (options "") (descr ""))
 	(lib (name "SparkFun-Qwiic") (type "KiCad") (uri "${KIPRJMOD}/SparkFun-Qwiic.pretty") (options "") (descr ""))
 	(lib (name "TPS25982_custom") (type "KiCad") (uri "${KIPRJMOD}/TPS25982_custom.pretty") (options "") (descr ""))
+	(lib (name "Inductor_SMD_4.5x4mm") (type "KiCad") (uri "${KIPRJMOD}/Inductor_SMD_4.5x4mm.pretty") (options "") (descr ""))
 )
