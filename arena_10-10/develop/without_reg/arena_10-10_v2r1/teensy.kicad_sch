@@ -8343,7 +8343,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25900"
+		(property "LCSC Part #" "C23162"
 			(at 175.26 176.53 90)
 			(hide yes)
 			(show_name no)
@@ -11701,7 +11701,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25900"
+		(property "LCSC Part #" "C23162"
 			(at 180.34 176.53 90)
 			(hide yes)
 			(show_name no)

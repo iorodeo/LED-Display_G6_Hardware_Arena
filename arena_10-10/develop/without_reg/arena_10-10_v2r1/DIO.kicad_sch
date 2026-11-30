@@ -1713,7 +1713,18 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C19712152"
+		(property "LCSC Part #" "C2837587"
+			(at 137.16 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
 			(at 137.16 85.09 0)
 			(hide yes)
 			(show_name no)

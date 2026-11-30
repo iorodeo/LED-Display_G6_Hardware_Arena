@@ -7909,7 +7909,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25900"
+		(property "LCSC Part #" "C23162"
 			(at 80.01 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -12180,7 +12180,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25900"
+		(property "LCSC Part #" "C23162"
 			(at 80.01 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -14953,7 +14953,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "d2e37dc3-83c4-4089-b2dd-575ac79d5ae2")
 		(property "Reference" "U82"
 			(at 129.54 210.82 0)
@@ -14998,6 +14998,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 129.54 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C6263143"
 			(at 129.54 224.79 0)
 			(hide yes)
 			(show_name no)
