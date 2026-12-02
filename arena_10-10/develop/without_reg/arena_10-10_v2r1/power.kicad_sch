@@ -9114,6 +9114,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 204.47 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "22eb9d73-5f3f-49ff-a7b2-9282d6cd83b1")
 		)
@@ -11822,6 +11833,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" ""
+			(at 360.68 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b735011a-2023-402d-b629-882c93dc467b")
 		)
@@ -14163,7 +14185,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C97929"
+		(property "LCSC Part #" "C77069"
 			(at 342.9 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -16271,6 +16293,17 @@
 			)
 		)
 		(property "LCSC Part #" "C594142"
+			(at 204.47 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
 			(at 204.47 233.68 0)
 			(hide yes)
 			(show_name no)
